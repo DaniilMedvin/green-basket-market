@@ -1,4 +1,6 @@
 @font-face{font-family:Onest;src:url(/fonts/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* в onest.woff2 нет ₴ */
+@font-face{font-family:Onest;src:url(/fonts/onest-uah.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20B4}
 :root{--ink:#12321a;--grass:#34851a;--yellow:#ffd21f;--pale:#eef5e4;--pad:clamp(18px,3.4vw,54px);--head:80px;--gap:clamp(76px,9vw,140px)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}

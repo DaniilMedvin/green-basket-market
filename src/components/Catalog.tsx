@@ -33,7 +33,7 @@ export default function Catalog() {
         {shown.map((g) => (
           <li key={g.id} style={{ viewTransitionName: `good-${g.id}` }}>
             <div className="ph"><img src={`img/${g.id}.webp`} alt="" loading="lazy" width="640" height="640" /></div>
-            <p className="cost"><b>{g.price}&nbsp;₽</b>{g.unit}</p>
+            <p className="cost"><b>{g.price}&nbsp;₴</b>{g.unit}</p>
             <h3>{g.name}</h3>
             <p>{g.from}</p>
           </li>
